@@ -26,3 +26,7 @@ or via HTTPS
 ```
 git clone https://github.com/stackcollision/GardenConquest
 ```
+
+## Deployment
+
+Use [this builder](https://github.com/zrisher/se_mod_builder).
